@@ -61,6 +61,12 @@ def validate_manifest(path, errors):
     if not SHA256.match(str(dl.get("sha256", ""))):
         errors.append(f"{rel}: download.sha256 must be 64 lowercase hex chars")
 
+    changelog = m.get("changelog")
+    if changelog is not None and not isinstance(changelog, str):
+        errors.append(f"{rel}: changelog must be a plain-text string")
+    if isinstance(changelog, str) and len(changelog) > 4000:
+        errors.append(f"{rel}: changelog must be at most 4000 characters")
+
     for cap in m.get("capabilities", []):
         if cap not in CAPABILITIES:
             errors.append(f"{rel}: unknown capability '{cap}'")
