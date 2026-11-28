@@ -1,0 +1,7 @@
+{
+  "id": "my-plugin",
+  "name": "My Plugin",
+  "version": "0.1.0",
+  "entry": "main.js",
+  "capabilities": ["ui"]
+}

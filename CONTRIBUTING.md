@@ -2,13 +2,22 @@
 
 ## Submitting a plugin
 
-1. **Fork** this repository.
-2. Copy `plugins/_template.json` → `plugins/<your-plugin-id>.json`.
-   - The id must be lowercase kebab-case and match the filename.
+1. **Fork** this repository and follow [AUTHORING.md](AUTHORING.md). Copy the
+   working package in `packages/template/` into your own source repository,
+   rename it, and implement your plugin.
+2. Build a deterministic release archive and record its size and SHA-256:
+   ```bash
+   python3 tools/package_plugin.py /path/to/your/plugin --out my-plugin-0.1.0.zip
+   ```
+   Test the zip through **Plugins → Marketplace → Install from .zip** before
+   submitting it.
+3. Copy `plugins/_template.json` → `plugins/<your-plugin-id>.json`.
+   - The id must be lowercase kebab-case and match the filename and package.
    - Pick the closest category: `diagnostics`, `coding`, `reporting`, `data`, `ui`, `tools`.
-3. **Host your package.** Recommended: create a GitHub Release in your own
-   plugin repo and attach the zip. Use that asset URL in `download.url`.
-4. Get the checksum: `sha256sum your-plugin.zip` → `download.sha256`.
+   - If the plugin uses `context.storage`, require app version `5.5.0` or newer.
+4. **Host your package.** Recommended: create a GitHub Release in your own
+   plugin repo and attach the zip. Use that permanent asset URL in
+   `download.url`, together with the packager's SHA-256 and byte size.
 5. Validate and regenerate the registry:
    ```bash
    python3 tools/validate.py
