@@ -20,6 +20,7 @@
   },
   "minAppVersion": "2.2.0",
   "license": "GPL-3.0-only",
+  "changelog": "Initial release: per-monitor I/M readiness, MIL state, distance since last clear, and a plain-language inspection readiness verdict.",
   "capabilities": [
     "live-data",
     "read-dtc"

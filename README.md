@@ -127,7 +127,18 @@ Categories: `diagnostics`, `coding`, `reporting`, `data`, `ui`, `tools`.
 
 ```
 GET https://plugins.beemuu.com/registry.json
+GET https://plugins.beemuu.com/registry.json.sig
 ```
+
+The deployment workflow signs the exact bytes of `registry.json` with pure
+Ed25519 after all site checks pass. BeeEmUu v5.4.0 and later verify that
+signature before accepting a fresh listing; a missing signature is permitted
+during the legacy transition with a visible notice, while an invalid signature
+is refused. Package downloads remain separately SHA-256 verified before install.
+
+Manifests may include an optional `changelog` string of up to 4,000 characters.
+These plain-text, per-version release notes appear on install and update consent
+screens in BeeEmUu v5.4.0 and later. Older app versions safely ignore the field.
 
 ## License
 

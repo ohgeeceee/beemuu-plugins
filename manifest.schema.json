@@ -30,6 +30,11 @@
     },
     "minAppVersion": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
     "license": { "type": "string", "maxLength": 40 },
+    "changelog": {
+      "type": "string",
+      "maxLength": 4000,
+      "description": "Optional plain-text release notes for this version, shown before install or update consent."
+    },
     "capabilities": {
       "type": "array",
       "items": { "type": "string", "enum": ["read-vin", "read-dtc", "clear-dtc", "live-data", "coding-write", "ecu-flash", "network", "filesystem"] },
