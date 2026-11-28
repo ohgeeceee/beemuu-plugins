@@ -80,13 +80,26 @@ development.
 
 ## Submit a plugin
 
-1. Fork this repo.
-2. Copy `plugins/_template.json` to `plugins/<your-plugin-id>.json` and fill it in.
-3. Host your plugin package (zip/tarball) somewhere durable — a GitHub Release
-   on your own repo works great — and put the download URL + SHA-256 in the manifest.
-4. Run the validator locally: `python3 tools/validate.py`
-5. Open a PR. CI re-checks your manifest; a maintainer merges; your plugin
-   appears on the marketplace site automatically.
+Start with the working package in [`packages/template/`](packages/template/) and
+follow [AUTHORING.md](AUTHORING.md) for the runtime API, private plugin storage,
+local sideload testing, packaging, and release hosting.
+
+```bash
+python3 tools/package_plugin.py packages/template --out my-plugin-0.1.0.zip
+```
+
+The stdlib-only packager validates the package and prints the exact byte size
+and SHA-256 for the marketplace manifest. Copy `plugins/_template.json` to
+`plugins/<your-plugin-id>.json`, fill it in, then run:
+
+```bash
+python3 tools/validate.py
+python3 tools/build_registry.py
+```
+
+Commit the manifest and regenerated registry, then open one plugin per PR. CI
+re-checks the submission and tests the author starter; a maintainer merges, and
+the plugin appears on the marketplace site automatically.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full rules (naming, safety
 review for anything that writes to an ECU, versioning).
