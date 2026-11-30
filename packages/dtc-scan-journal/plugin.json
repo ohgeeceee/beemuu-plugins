@@ -1,0 +1,7 @@
+{
+  "id": "dtc-scan-journal",
+  "name": "DTC Scan Journal",
+  "version": "1.0.0",
+  "entry": "main.js",
+  "capabilities": ["ui", "read-vin", "read-dtc", "filesystem"]
+}

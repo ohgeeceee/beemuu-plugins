@@ -17,6 +17,11 @@ jobs:
         run: python3 tools/validate.py
       - name: Test author starter and deterministic packager
         run: python3 tools/test_package_plugin.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test marketplace plugin runtime behavior
+        run: node --test tools/test_new_plugins.cjs
       - name: Rebuild registry and check it is up to date
         run: |
           python3 tools/build_registry.py

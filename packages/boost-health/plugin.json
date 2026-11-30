@@ -1,0 +1,7 @@
+{
+  "id": "boost-health",
+  "name": "Boost Health",
+  "version": "1.0.0",
+  "entry": "main.js",
+  "capabilities": ["ui", "live-data", "filesystem"]
+}

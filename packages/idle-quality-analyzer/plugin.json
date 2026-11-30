@@ -1,0 +1,7 @@
+{
+  "id": "idle-quality-analyzer",
+  "name": "Idle Quality Analyzer",
+  "version": "1.0.0",
+  "entry": "main.js",
+  "capabilities": ["ui", "live-data", "filesystem"]
+}

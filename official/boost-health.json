@@ -1,0 +1,20 @@
+{
+  "id": "boost-health",
+  "name": "Boost Health",
+  "version": "1.0.0",
+  "author": "ohgeeceee",
+  "official": true,
+  "description": "Compare direct or MAP-derived boost against a configurable target by RPM band, filter low-load samples, retain session summaries, and export detailed boost, RPM, and load measurements.",
+  "category": "diagnostics",
+  "tags": ["boost", "turbo", "map", "rpm"],
+  "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+  "download": {
+    "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/boost-health-1.0.0.zip",
+    "sha256": "ba9c79eb506d32b9d667cbb9f243c1c9b2cc3e19331e7d68c90d74eef9a35f2f",
+    "sizeBytes": 5604
+  },
+  "minAppVersion": "5.5.0",
+  "license": "GPL-3.0-only",
+  "changelog": "Initial release: direct and MAP-derived boost, RPM-band target comparisons, persistent settings and summaries, and CSV export.",
+  "capabilities": ["ui", "live-data", "filesystem"]
+}

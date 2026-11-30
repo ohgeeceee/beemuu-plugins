@@ -1,0 +1,20 @@
+{
+  "id": "idle-quality-analyzer",
+  "name": "Idle Quality Analyzer",
+  "version": "1.0.0",
+  "author": "ohgeeceee",
+  "official": true,
+  "description": "Measure warm stationary idle with mean RPM, standard deviation, observed range, target comparison, recent session summaries, and CSV export while excluding moving or cold samples.",
+  "category": "diagnostics",
+  "tags": ["idle", "rpm", "stability", "csv"],
+  "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+  "download": {
+    "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/idle-quality-analyzer-1.0.0.zip",
+    "sha256": "d541c579c73f0f1d42434caac36541614331694f67b1feb4c32eb24ef0083f2e",
+    "sizeBytes": 5234
+  },
+  "minAppVersion": "5.5.0",
+  "license": "GPL-3.0-only",
+  "changelog": "Initial release: configurable idle target, warm stationary sample filtering, stability statistics, saved summaries, and CSV export.",
+  "capabilities": ["ui", "live-data", "filesystem"]
+}

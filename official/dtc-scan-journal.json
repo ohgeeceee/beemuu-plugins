@@ -1,0 +1,20 @@
+{
+  "id": "dtc-scan-journal",
+  "name": "DTC Scan Journal",
+  "version": "1.0.0",
+  "author": "ohgeeceee",
+  "official": true,
+  "description": "Keep five fault-memory snapshots with VIN and visit notes, compare new, persistent, and resolved codes between visits, and export JSON or comparison CSV reports.",
+  "category": "diagnostics",
+  "tags": ["dtc", "history", "comparison", "journal"],
+  "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+  "download": {
+    "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/dtc-scan-journal-1.0.0.zip",
+    "sha256": "3b9327e58133c56114091fbf389deb9cc6559c3970c5bc50030b1e1ddf88c9cd",
+    "sizeBytes": 5498
+  },
+  "minAppVersion": "5.5.0",
+  "license": "GPL-3.0-only",
+  "changelog": "Initial release: persistent DTC snapshots, visit notes, new/persistent/resolved comparisons, and JSON/CSV export.",
+  "capabilities": ["ui", "read-vin", "read-dtc", "filesystem"]
+}

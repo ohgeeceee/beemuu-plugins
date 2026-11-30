@@ -37,7 +37,7 @@
     },
     "capabilities": {
       "type": "array",
-      "items": { "type": "string", "enum": ["read-vin", "read-dtc", "clear-dtc", "live-data", "coding-write", "ecu-flash", "network", "filesystem"] },
+      "items": { "type": "string", "enum": ["ui", "read-vin", "read-dtc", "clear-dtc", "live-data", "coding-write", "ecu-flash", "network", "filesystem"] },
       "description": "Declared capabilities. coding-write / ecu-flash require manual safety review."
     }
   }

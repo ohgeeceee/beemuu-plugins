@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCHEMA_PATH = os.path.join(ROOT, "manifest.schema.json")
 MANIFEST_DIRS = ["plugins", "official"]
 CATEGORIES = ["diagnostics", "coding", "reporting", "data", "ui", "tools"]
-CAPABILITIES = ["read-vin", "read-dtc", "clear-dtc", "live-data",
+CAPABILITIES = ["ui", "read-vin", "read-dtc", "clear-dtc", "live-data",
                 "coding-write", "ecu-flash", "network", "filesystem"]
 REQUIRED = ["id", "name", "version", "author", "description",
             "category", "download", "minAppVersion", "license"]

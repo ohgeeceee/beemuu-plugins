@@ -2,6 +2,35 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "id": "battery-charging-analyzer",
+      "name": "Battery & Charging Analyzer",
+      "version": "1.0.0",
+      "author": "ohgeeceee",
+      "official": true,
+      "description": "Record voltage and RPM, separate engine-off and charging samples, review cautious 12 V reference assessments, retain recent session summaries, and export the measurements as CSV.",
+      "category": "diagnostics",
+      "tags": [
+        "battery",
+        "charging",
+        "voltage",
+        "alternator"
+      ],
+      "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+      "download": {
+        "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/battery-charging-analyzer-1.0.0.zip",
+        "sha256": "3a46d4117bca08847dc96cfa2f881c694acd4535ffaf8a6d1eb15f909cc01717",
+        "sizeBytes": 5016
+      },
+      "minAppVersion": "5.5.0",
+      "license": "GPL-3.0-only",
+      "changelog": "Initial release: engine-off and running voltage statistics, reference-band guidance, saved session summaries, and CSV export.",
+      "capabilities": [
+        "ui",
+        "live-data",
+        "filesystem"
+      ]
+    },
+    {
       "id": "battery-registration",
       "name": "Battery Registration",
       "version": "1.0.0",
@@ -27,6 +56,35 @@
         "read-vin",
         "live-data",
         "coding-write"
+      ]
+    },
+    {
+      "id": "boost-health",
+      "name": "Boost Health",
+      "version": "1.0.0",
+      "author": "ohgeeceee",
+      "official": true,
+      "description": "Compare direct or MAP-derived boost against a configurable target by RPM band, filter low-load samples, retain session summaries, and export detailed boost, RPM, and load measurements.",
+      "category": "diagnostics",
+      "tags": [
+        "boost",
+        "turbo",
+        "map",
+        "rpm"
+      ],
+      "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+      "download": {
+        "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/boost-health-1.0.0.zip",
+        "sha256": "ba9c79eb506d32b9d667cbb9f243c1c9b2cc3e19331e7d68c90d74eef9a35f2f",
+        "sizeBytes": 5604
+      },
+      "minAppVersion": "5.5.0",
+      "license": "GPL-3.0-only",
+      "changelog": "Initial release: direct and MAP-derived boost, RPM-band target comparisons, persistent settings and summaries, and CSV export.",
+      "capabilities": [
+        "ui",
+        "live-data",
+        "filesystem"
       ]
     },
     {
@@ -80,6 +138,36 @@
       "capabilities": [
         "read-vin",
         "read-dtc"
+      ]
+    },
+    {
+      "id": "dtc-scan-journal",
+      "name": "DTC Scan Journal",
+      "version": "1.0.0",
+      "author": "ohgeeceee",
+      "official": true,
+      "description": "Keep five fault-memory snapshots with VIN and visit notes, compare new, persistent, and resolved codes between visits, and export JSON or comparison CSV reports.",
+      "category": "diagnostics",
+      "tags": [
+        "dtc",
+        "history",
+        "comparison",
+        "journal"
+      ],
+      "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+      "download": {
+        "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/dtc-scan-journal-1.0.0.zip",
+        "sha256": "3b9327e58133c56114091fbf389deb9cc6559c3970c5bc50030b1e1ddf88c9cd",
+        "sizeBytes": 5498
+      },
+      "minAppVersion": "5.5.0",
+      "license": "GPL-3.0-only",
+      "changelog": "Initial release: persistent DTC snapshots, visit notes, new/persistent/resolved comparisons, and JSON/CSV export.",
+      "capabilities": [
+        "ui",
+        "read-vin",
+        "read-dtc",
+        "filesystem"
       ]
     },
     {
@@ -193,6 +281,35 @@
       ]
     },
     {
+      "id": "idle-quality-analyzer",
+      "name": "Idle Quality Analyzer",
+      "version": "1.0.0",
+      "author": "ohgeeceee",
+      "official": true,
+      "description": "Measure warm stationary idle with mean RPM, standard deviation, observed range, target comparison, recent session summaries, and CSV export while excluding moving or cold samples.",
+      "category": "diagnostics",
+      "tags": [
+        "idle",
+        "rpm",
+        "stability",
+        "csv"
+      ],
+      "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+      "download": {
+        "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/idle-quality-analyzer-1.0.0.zip",
+        "sha256": "d541c579c73f0f1d42434caac36541614331694f67b1feb4c32eb24ef0083f2e",
+        "sizeBytes": 5234
+      },
+      "minAppVersion": "5.5.0",
+      "license": "GPL-3.0-only",
+      "changelog": "Initial release: configurable idle target, warm stationary sample filtering, stability statistics, saved summaries, and CSV export.",
+      "capabilities": [
+        "ui",
+        "live-data",
+        "filesystem"
+      ]
+    },
+    {
       "id": "live-data-logger",
       "name": "Live Data Logger",
       "version": "1.0.0",
@@ -297,6 +414,35 @@
       "minAppVersion": "2.2.0",
       "license": "GPL-3.0-only",
       "capabilities": [
+        "live-data",
+        "filesystem"
+      ]
+    },
+    {
+      "id": "trip-stats",
+      "name": "Trip Stats",
+      "version": "1.0.0",
+      "author": "ohgeeceee",
+      "official": true,
+      "description": "Record speed and RPM into estimated distance, moving and idle time, average and maximum speed, idle share, recent trip summaries, and CSV exports without requiring fuel-flow data.",
+      "category": "data",
+      "tags": [
+        "trip",
+        "distance",
+        "speed",
+        "csv"
+      ],
+      "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+      "download": {
+        "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/trip-stats-1.0.0.zip",
+        "sha256": "2895c8d255875ff1eaed5b22ab4b9e7a722fec11f5d504f46e52917a2ad922ed",
+        "sizeBytes": 4613
+      },
+      "minAppVersion": "5.5.0",
+      "license": "GPL-3.0-only",
+      "changelog": "Initial release: live trip totals, gap-aware distance integration, ten saved trip summaries, and CSV export.",
+      "capabilities": [
+        "ui",
         "live-data",
         "filesystem"
       ]

@@ -1,0 +1,20 @@
+{
+  "id": "battery-charging-analyzer",
+  "name": "Battery & Charging Analyzer",
+  "version": "1.0.0",
+  "author": "ohgeeceee",
+  "official": true,
+  "description": "Record voltage and RPM, separate engine-off and charging samples, review cautious 12 V reference assessments, retain recent session summaries, and export the measurements as CSV.",
+  "category": "diagnostics",
+  "tags": ["battery", "charging", "voltage", "alternator"],
+  "homepage": "https://github.com/ohgeeceee/beemuu-plugins",
+  "download": {
+    "url": "https://github.com/ohgeeceee/beemuu-plugins/releases/download/v1.3/battery-charging-analyzer-1.0.0.zip",
+    "sha256": "3a46d4117bca08847dc96cfa2f881c694acd4535ffaf8a6d1eb15f909cc01717",
+    "sizeBytes": 5016
+  },
+  "minAppVersion": "5.5.0",
+  "license": "GPL-3.0-only",
+  "changelog": "Initial release: engine-off and running voltage statistics, reference-band guidance, saved session summaries, and CSV export.",
+  "capabilities": ["ui", "live-data", "filesystem"]
+}
